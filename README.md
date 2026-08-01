@@ -1,6 +1,7 @@
-<h1>Budget-Mitra</h1>
+<div align="center">
+  <h1>Budget Mitra</h1>
   <p><strong>AI-Powered Price Intelligence Platform</strong></p>
-  
+
   > *"Don't just compare prices. Understand them."*
 
   <p align="center">
@@ -15,36 +16,40 @@
 
 ---
 
-## 🌟 The Problem
+## The Problem
+
 Every day, millions of online shoppers make one critical mistake — **they buy on impulse.**
+
 Current price comparison tools only show you *what* a product costs today. They don't answer the questions that actually matter:
+
 - *Is this the cheapest this product has ever been?*
 - *Should I buy now, or wait?*
 - *Will the price drop again before Diwali?*
 
-## 💡 The Solution
-**Budet Mitra** is a **Price Intelligence System**. 
-Where traditional tools answer *"Where is it cheapest right now?"*, It uses Historical Data, Trend Analysis, and Machine Learning to tell you **when** to buy.
+## The Solution
+
+**Budget Mitra** is a **Price Intelligence System**.
+Where traditional tools answer *"Where is it cheapest right now?"*, Budget Mitra uses historical data, trend analysis, and machine learning to tell you **when** to buy.
 
 ---
 
-## 🔥 Key Features
+## Key Features
 
-### 🛒 Cross-Platform Comparison
+### Cross-Platform Comparison
 Instantly find the best deal across Amazon, Flipkart, Myntra, and more in under 3 seconds. See prices, ratings, and delivery estimates in one clean dashboard.
 
-### 📈 Historical Price Analysis
+### Historical Price Analysis
 View interactive 7, 30, and 90-day price trends to understand market fluctuations, seasonal pricing, and spot all-time lows.
 
-### 🧠 AI Price Intelligence Engine
-Powered by **Facebook Prophet** and custom ML pipelines, Antigravity predicts the next 14-day price movement and gives you a definitive **BUY NOW** or **WAIT** recommendation, backed by a dynamic Deal Score (0-100).
+### AI Price Intelligence Engine
+Powered by **Facebook Prophet** and custom ML pipelines, Budget Mitra predicts the next 14-day price movement and gives you a definitive **BUY NOW** or **WAIT** recommendation, backed by a dynamic Deal Score (0-100).
 
-### 🔔 Smart Price Drop Alerts
-Set a target price and forget it. Antigravity's background workers poll prices every 30 minutes and send you an email (SendGrid) and an in-app notification the exact moment your target is hit.
+### Smart Price Drop Alerts
+Set a target price and forget it. Budget Mitra's background workers poll prices every 30 minutes and send you an email (SendGrid) and an in-app notification the exact moment your target is hit.
 
 ---
 
-## 🏗️ Architecture & Tech Stack
+## Architecture & Tech Stack
 
 Budget Mitra uses a highly scalable, microservices-inspired architecture:
 
@@ -81,5 +86,5 @@ Budget Mitra uses a highly scalable, microservices-inspired architecture:
 ---
 
 <div align="center">
-  <p>Built with ❤️ by The GC Coders.</p>
+  <p>Built by <a href="https://github.com/vvanshverma148-star">Vansh Verma</a> &amp; The GC Coders.</p>
 </div>
