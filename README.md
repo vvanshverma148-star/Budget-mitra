@@ -85,6 +85,18 @@ Budget Mitra uses a highly scalable, microservices-inspired architecture:
 
 ---
 
+## Backend unit tests
+
+With Node.js 20 or newer, run the following from the repository root:
+
+```bash
+npm --prefix backend test
+```
+
+The price-calculation utility tests check tax, offer eligibility, discount caps, fees and the final payable price. They use Node's built-in test runner and require no dependency installation, database, API server or API keys. These are unit tests for the utility module, not an end-to-end test of the web application.
+
+---
+
 <div align="center">
   <p>Built by <a href="https://github.com/vvanshverma148-star">Vansh Verma</a> &amp; The GC Coders.</p>
 </div>
