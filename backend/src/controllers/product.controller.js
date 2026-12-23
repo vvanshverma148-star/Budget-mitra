@@ -264,12 +264,18 @@ exports.getRecommendation = async (req, res) => {
     const prices = rows.map(r => r.price);
     const currentPrice = prices[prices.length - 1];
     const avgPrice = prices.reduce((a, b) => a + b, 0) / prices.length;
+    const recommendation = currentPrice <= avgPrice ? "BUY" : "WAIT";
+    const expectedDropWindow = recommendation === "WAIT" ? "2-3 weeks" : "0 days";
+    const explanation = `Current price is ${currentPrice <= avgPrice ? "below" : "above"} the 12-month average.`;
     res.json({
-      action: currentPrice <= avgPrice ? "BUY NOW" : "WAIT",
+      recommendation,
+      expectedDropWindow,
+      explanation,
+      action: recommendation === "BUY" ? "BUY NOW" : "WAIT",
       confidence: 85,
       expectedDrop: currentPrice > avgPrice ? Math.round(currentPrice - avgPrice) : 0,
-      waitTime: currentPrice > avgPrice ? "2-3 weeks" : "0 days",
-      reason: `Current price is ${currentPrice <= avgPrice ? "below" : "above"} the 12-month average.`
+      waitTime: expectedDropWindow,
+      reason: explanation
     });
 
   } catch (error) {
